@@ -8,6 +8,12 @@ import { getDefaultValues, variableDefinitions } from "./variables";
 useVariableStore.getState().initialize(getDefaultValues());
 initializeVariableColors(variableDefinitions);
 
+import { graphShapesIntroBlocks } from "./sections/graphShapesIntro";
+import { linearCoefficientBlocks } from "./sections/linearCoefficient";
+import { fiveCurveFamiliesBlocks } from "./sections/fiveCurveFamilies";
+import { minusSignFlipBlocks } from "./sections/minusSignFlip";
+import { graphShapesConclusionBlocks } from "./sections/graphShapesConclusion";
+
 /**
  * ------------------------------------------------------------------
  * BLOCK CONFIGURATION
@@ -85,5 +91,9 @@ initializeVariableColors(variableDefinitions);
  */
 
 export const blocks: ReactElement[] = [
-    // Start adding your blocks here!
+    ...graphShapesIntroBlocks,
+    ...linearCoefficientBlocks,
+    ...fiveCurveFamiliesBlocks,
+    ...minusSignFlipBlocks,
+    ...graphShapesConclusionBlocks,
 ];
