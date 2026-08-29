@@ -2,7 +2,6 @@
   "version": 3,
   "blockIds": [
     "graph-shapes-title",
-    "block-1788004449816",
     "graph-shapes-opening",
     "graph-shapes-promise",
     "linear-coefficient-heading",
@@ -27,18 +26,6 @@
       "columns": [
         [
           "graph-shapes-title"
-        ]
-      ],
-      "props": {
-        "maxWidth": "xl"
-      }
-    },
-    {
-      "id": "layout-block-1788004449816",
-      "type": "stack",
-      "columns": [
-        [
-          "block-1788004449816"
         ]
       ],
       "props": {
