@@ -1,4 +1,241 @@
 {
-  "version": 2,
-  "blockIds": []
+  "version": 3,
+  "blockIds": [
+    "graph-shapes-title",
+    "block-1788004449816",
+    "graph-shapes-opening",
+    "graph-shapes-promise",
+    "linear-coefficient-heading",
+    "linear-coefficient-setup",
+    "linear-coefficient-visual",
+    "linear-coefficient-insight",
+    "five-curves-heading",
+    "five-curves-setup",
+    "five-curves-visual",
+    "five-curves-insight",
+    "minus-sign-heading",
+    "minus-sign-setup",
+    "minus-sign-visual",
+    "minus-sign-insight",
+    "graph-shapes-wrapup-heading",
+    "graph-shapes-wrapup"
+  ],
+  "rows": [
+    {
+      "id": "layout-graph-shapes-title",
+      "type": "stack",
+      "columns": [
+        [
+          "graph-shapes-title"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-block-1788004449816",
+      "type": "stack",
+      "columns": [
+        [
+          "block-1788004449816"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-graph-shapes-opening",
+      "type": "stack",
+      "columns": [
+        [
+          "graph-shapes-opening"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-graph-shapes-promise",
+      "type": "stack",
+      "columns": [
+        [
+          "graph-shapes-promise"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-linear-coefficient-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "linear-coefficient-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-linear-coefficient-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "linear-coefficient-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "linear-coefficient-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "linear-coefficient-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-linear-coefficient-insight",
+      "type": "stack",
+      "columns": [
+        [
+          "linear-coefficient-insight"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-five-curves-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "five-curves-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-five-curves-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "five-curves-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "five-curves-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "five-curves-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-five-curves-insight",
+      "type": "stack",
+      "columns": [
+        [
+          "five-curves-insight"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-minus-sign-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "minus-sign-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-minus-sign-setup",
+      "type": "stack",
+      "columns": [
+        [
+          "minus-sign-setup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "minus-sign-visual",
+      "type": "stack",
+      "columns": [
+        [
+          "minus-sign-visual"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-minus-sign-insight",
+      "type": "stack",
+      "columns": [
+        [
+          "minus-sign-insight"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-graph-shapes-wrapup-heading",
+      "type": "stack",
+      "columns": [
+        [
+          "graph-shapes-wrapup-heading"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    },
+    {
+      "id": "layout-graph-shapes-wrapup",
+      "type": "stack",
+      "columns": [
+        [
+          "graph-shapes-wrapup"
+        ]
+      ],
+      "props": {
+        "maxWidth": "xl"
+      }
+    }
+  ]
 }
