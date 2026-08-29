@@ -12,12 +12,6 @@ export const graphShapesIntroBlocks: ReactElement[] = [
         </Block>
     </StackLayout>,
 
-    <StackLayout key="layout-block-1788004472234" maxWidth="xl">
-        <Block id="block-1788004472234" padding="sm">
-            <EditableParagraph id="para-block-1788004472234" blockId="block-1788004472234"></EditableParagraph>
-        </Block>
-    </StackLayout>,
-
     <StackLayout key="layout-graph-shapes-opening" maxWidth="xl">
         <Block id="graph-shapes-opening" padding="sm">
             <EditableParagraph id="para-graph-shapes-opening" blockId="graph-shapes-opening">
